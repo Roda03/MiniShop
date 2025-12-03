@@ -1,0 +1,342 @@
+/* --------------------------------------------------
+   RESET & VARIABLES GLOBALES
+--------------------------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+:root {
+  --bg: #0e1118;
+  --text: #ffffff;
+  --primary: #6a8dff;
+  --accent: #ff4e88;
+
+  --glass: rgba(255, 255, 255, 0.06);
+  --radius: 18px;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  --blur: blur(18px);
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #1c2333, #0e1118 70%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* --------------------------------------------------
+   NAVBAR
+--------------------------------------------------*/
+.navbar {
+  position: sticky;
+  top: 0;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  backdrop-filter: var(--blur);
+  background: var(--glass);
+  box-shadow: var(--shadow);
+  z-index: 20;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  animation: fadeDown 0.6s ease;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.links a:hover {
+  color: var(--accent);
+}
+
+/* --------------------------------------------------
+   HOME — SECCIÓN RENOVADA
+--------------------------------------------------*/
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+  min-height: 80vh;
+  animation: fadeIn 0.7s ease;
+  gap: 40px;
+}
+
+/* Texto */
+.hero-content {
+  max-width: 50%;
+}
+
+.hero-title {
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 800;
+  color: white;
+}
+
+.hero-title span {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-sub {
+  margin-top: 16px;
+  font-size: 20px;
+  opacity: 0.8;
+  max-width: 90%;
+}
+
+/* Botón CTA */
+.hero-btn {
+  margin-top: 35px;
+  padding: 14px 32px;
+  font-size: 18px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  color: white;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(100,100,255,0.4);
+}
+
+.hero-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 25px rgba(255,100,150,0.5);
+}
+
+/* Imagen */
+.hero-image img {
+  width: 480px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  animation: slideUp 0.7s ease;
+  filter: brightness(0.85);
+  transition: 0.3s;
+}
+
+.hero-image img:hover {
+  transform: scale(1.03);
+  filter: brightness(1);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------
+   SHOP
+--------------------------------------------------*/
+.shop {
+  padding: 50px 40px;
+  animation: fadeIn 0.6s ease;
+}
+
+.search {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: var(--glass);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--radius);
+  color: var(--text);
+}
+
+.filters {
+  margin-top: 20px;
+  display: flex;
+  gap: 14px;
+}
+
+.filters button {
+  padding: 10px 20px;
+  background: var(--glass);
+  backdrop-filter: var(--blur);
+  border: none;
+  color: white;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filters button:hover {
+  background: var(--primary);
+}
+
+/* PRODUCT GRID */
+.grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* --------------------------------------------------
+   PRODUCT CARD
+--------------------------------------------------*/
+.product-card {
+  background: var(--glass);
+  backdrop-filter: var(--blur);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: 0.2s;
+  animation: slideUp 0.6s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+.product-card h3 {
+  margin: 12px 0;
+}
+
+.product-card p {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.btn-add {
+  margin-top: 10px;
+  padding: 12px 18px;
+  background: var(--primary);
+  border: none;
+  color: white;
+  border-radius: var(--radius);
+  transition: 0.2s;
+}
+
+.btn-add:hover {
+  opacity: 0.8;
+}
+
+/* --------------------------------------------------
+   CART
+--------------------------------------------------*/
+.cart {
+  padding: 50px 40px;
+}
+
+.cart .list {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cart-item {
+  background: var(--glass);
+  backdrop-filter: var(--blur);
+  padding: 18px;
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-item button {
+  background: var(--accent);
+  border: none;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* --------------------------------------------------
+   ANIMACIÓN PULSE (Opción C)
+--------------------------------------------------*/
+.cart-item button:hover,
+.clear:hover {
+  animation: pulseBtn 0.35s ease forwards;
+}
+
+@keyframes pulseBtn {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.09); }
+  100% { transform: scale(1); }
+}
+
+/* CLEAR CART BUTTON */
+.clear {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius);
+  color: white;
+  cursor: pointer;
+}
+
+/* --------------------------------------------------
+   TOAST
+--------------------------------------------------*/
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--primary);
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  color: white;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.3s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --------------------------------------------------
+   ANIMACIONES GENERALES
+--------------------------------------------------*/
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

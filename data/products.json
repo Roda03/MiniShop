@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Auriculares Pro X",
+    "price": 120,
+    "img": "https://images.unsplash.com/photo-1580894908361-967195033215?q=80&w=800&auto=format&fit=crop",
+    "category": "audio"
+  },
+  {
+    "id": 2,
+    "name": "Mouse Gamer RGB",
+    "price": 45,
+    "img": "https://images.unsplash.com/photo-1587825140708-6b85048ce7aa?q=80&w=800&auto=format&fit=crop",
+    "category": "peripherals"
+  },
+  {
+    "id": 3,
+    "name": "Teclado Mecánico Azul",
+    "price": 80,
+    "img": "https://images.unsplash.com/photo-1591362128382-27d9f94f376c?q=80&w=800&auto=format&fit=crop",
+    "category": "peripherals"
+  },
+  {
+    "id": 4,
+    "name": "Cámara Web HD",
+    "price": 60,
+    "img": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?q=80&w=800&auto=format&fit=crop",
+    "category": "peripherals"
+  },
+  {
+    "id": 5,
+    "name": "Parlante Bluetooth Max",
+    "price": 75,
+    "img": "https://images.unsplash.com/photo-1616628003969-54410cd72fee?q=80&w=800&auto=format&fit=crop",
+    "category": "audio"
+  },
+  {
+    "id": 6,
+    "name": "Auriculares Over-Ear Studio",
+    "price": 150,
+    "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop",
+    "category": "audio"
+  },
+  {
+    "id": 7,
+    "name": "Microfono USB Pro",
+    "price": 140,
+    "img": "https://images.unsplash.com/photo-1587560699334-cc4ff1a4e76b?q=80&w=800&auto=format&fit=crop",
+    "category": "audio"
+  },
+  {
+    "id": 8,
+    "name": "Barra de Sonido",
+    "price": 110,
+    "img": "https://images.unsplash.com/photo-1598550874173-ced3a5f84b47?q=80&w=800&auto=format&fit=crop",
+    "category": "audio"
+  },
+  {
+    "id": 9,
+    "name": "Laptop Light Pro",
+    "price": 900,
+    "img": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=800&auto=format&fit=crop",
+    "category": "computers"
+  },
+  {
+    "id": 10,
+    "name": "Monitor Gaming 144Hz",
+    "price": 240,
+    "img": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?q=80&w=800&auto=format&fit=crop",
+    "category": "computers"
+  },
+  {
+    "id": 11,
+    "name": "Teclado Low-Profile",
+    "price": 65,
+    "img": "https://images.unsplash.com/photo-1587825140708-6b85048ce7aa?q=80&w=800&auto=format&fit=crop",
+    "category": "peripherals"
+  },
+  {
+    "id": 12,
+    "name": "Mouse Inalámbrico Slim",
+    "price": 35,
+    "img": "https://images.unsplash.com/photo-1587825140708-6b85048ce777?q=80&w=800&auto=format&fit=crop",
+    "category": "peripherals"
+  },
+  {
+    "id": 13,
+    "name": "Tablet Touch HD",
+    "price": 200,
+    "img": "https://images.unsplash.com/photo-1517336714731-489689fd1c02?q=80&w=800&auto=format&fit=crop",
+    "category": "computers"
+  },
+  {
+    "id": 14,
+    "name": "Smartwatch Fit 2",
+    "price": 95,
+    "img": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=800&auto=format&fit=crop",
+    "category": "wearables"
+  },
+  {
+    "id": 15,
+    "name": "Cargador Inalámbrico",
+    "price": 30,
+    "img": "https://images.unsplash.com/photo-1584270354949-c26b0d5b5a55?q=80&w=800&auto=format&fit=crop",
+    "category": "accessories"
+  },
+  {
+    "id": 16,
+    "name": "Control para Gaming",
+    "price": 50,
+    "img": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800&auto=format&fit=crop",
+    "category": "peripherals"
+  },
+  {
+    "id": 17,
+    "name": "Mini Drone Cam",
+    "price": 180,
+    "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop",
+    "category": "gadgets"
+  },
+  {
+    "id": 18,
+    "name": "Soporte de Laptop Ergonomic",
+    "price": 40,
+    "img": "https://images.unsplash.com/photo-1597655603635-e0c35e3d087b?q=80&w=800&auto=format&fit=crop",
+    "category": "accessories"
+  },
+  {
+    "id": 19,
+    "name": "Router Wi-Fi 6",
+    "price": 95,
+    "img": "https://images.unsplash.com/photo-1598373182133-5b3a5c35ad62?q=80&w=800&auto=format&fit=crop",
+    "category": "gadgets"
+  },
+  {
+    "id": 20,
+    "name": "Smart Speaker AI",
+    "price": 70,
+    "img": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?q=80&w=800&auto=format&fit=crop",
+    "category": "audio"
+  }
+]
